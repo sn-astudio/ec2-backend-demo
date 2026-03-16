@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/api/hello")
 async def root():
-    return {"message": "Hello from FastAPI on EC2!"}
+    return {"message": "Hello from FastAPI on EC2."}
